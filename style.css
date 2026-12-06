@@ -1,0 +1,19 @@
+.box1{
+width: 200px;
+height: 200px;
+background: deeppink;
+}
+.box2{
+width:200px;
+height: 200px;
+background: darkolivegreen;
+}
+.box3{
+width: 200px;
+height: 200px;
+background: mediumblue;
+}
+.container{
+display: flex;
+justify-content: space-around;
+}
